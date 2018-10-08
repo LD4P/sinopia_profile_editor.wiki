@@ -1,3 +1,5 @@
+https://docs.docker.com
+
 ### Docker terminology
 - A docker **image** is like a known recipe.
 - A docker **container** is a running instance of an image
